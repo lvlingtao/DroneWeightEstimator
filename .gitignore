@@ -1,0 +1,10 @@
+# 忽略安装文件夹
+/Package/
+# 忽略测试文件夹
+/Test/
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略打包文件
+main.spec

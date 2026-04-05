@@ -1,0 +1,8 @@
+crewmass: 0
+payloadmass: 5.0
+LiftDrag_Ratio: 10
+A: 0.86
+c: -0.06
+C: 0.0001862
+k: 3.493e4
+k_vs: 1.0

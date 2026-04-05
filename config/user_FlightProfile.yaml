@@ -1,0 +1,28 @@
+units:
+  distance: km
+  duration: min
+  speed: km/h
+flight_profile:
+- phase: 0
+  name: 暖机及起飞
+  type: climb
+  duration: 10
+  fuelrate: 0.98
+- phase: 1
+  name: 巡航
+  type: cruise
+  distance: 120
+  speed: 85
+- phase: 2
+  name: 悬停检查
+  type: hover
+  duration: 20
+- phase: 3
+  name: 盘旋
+  type: circle
+  duration: 30
+- phase: 4
+  name: 降落
+  type: descent
+  duration: 10
+  fuelrate: 0.995
